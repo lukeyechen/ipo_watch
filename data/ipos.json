@@ -1,6 +1,13 @@
 {
   "rows": [
     {
+      "date": "2026-12-02",
+      "ticker": "RACV",
+      "name": "Research Alliance Corporation V",
+      "offer": 10.0,
+      "kind": "Listing"
+    },
+    {
       "date": "2026-11-19",
       "ticker": "ANT",
       "name": "Anthropic, PBC",
@@ -1884,6 +1891,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-02T18:25:52.586812+00:00",
+  "updated_at": "2026-12-03T22:15:56.227498+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
