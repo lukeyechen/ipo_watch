@@ -1,6 +1,13 @@
 {
   "rows": [
     {
+      "date": "2026-12-04",
+      "ticker": "FBLL",
+      "name": "Football Manager SPAC Inc.",
+      "offer": 10.0,
+      "kind": "SPAC"
+    },
+    {
       "date": "2026-12-02",
       "ticker": "RACV",
       "name": "Research Alliance Corporation V",
@@ -1891,6 +1898,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-05T04:40:05.704739+00:00",
+  "updated_at": "2026-12-06T04:13:37.729535+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
