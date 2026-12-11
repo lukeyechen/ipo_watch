@@ -1200,7 +1200,7 @@
     {
       "date": "2026-04-17",
       "ticker": "JATT",
-      "name": "JATT II Acquisition Corp.",
+      "name": "JATT II Acquisition Corp",
       "offer": 10.0,
       "kind": "SPAC"
     },
@@ -1898,6 +1898,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-10T11:29:59.306579+00:00",
+  "updated_at": "2026-12-11T12:15:58.304287+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
