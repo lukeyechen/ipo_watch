@@ -8,6 +8,13 @@
       "kind": "Listing"
     },
     {
+      "date": "2026-12-16",
+      "ticker": "KACQ",
+      "name": "Kartoon Studios Acquisition Corp",
+      "offer": 10.0,
+      "kind": "SPAC"
+    },
+    {
       "date": "2026-12-04",
       "ticker": "FBLL",
       "name": "Football Manager SPAC Inc.",
@@ -1752,6 +1759,13 @@
     },
     {
       "date": "2026-01-28",
+      "ticker": "NTAQ",
+      "name": "KRAKacquisition Corp.",
+      "offer": null,
+      "kind": "SPAC"
+    },
+    {
+      "date": "2026-01-28",
       "ticker": "KRAQ",
       "name": "KRAKacquisition Corp",
       "offer": 10.0,
@@ -1905,6 +1919,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-17T03:27:41.111612+00:00",
+  "updated_at": "2026-12-18T02:38:18.417895+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
