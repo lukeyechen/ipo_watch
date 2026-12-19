@@ -1,6 +1,13 @@
 {
   "rows": [
     {
+      "date": "2026-12-18",
+      "ticker": "FFM",
+      "name": "Fairmount Biotech Opportunities Corp",
+      "offer": 10.0,
+      "kind": "Listing"
+    },
+    {
       "date": "2026-12-16",
       "ticker": "LIS",
       "name": "LIS Technologies Inc.",
@@ -1919,6 +1926,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-18T02:38:18.417895+00:00",
+  "updated_at": "2026-12-19T02:31:29.203112+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
