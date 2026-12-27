@@ -176,6 +176,13 @@
       "kind": "SPAC"
     },
     {
+      "date": "2026-10-01",
+      "ticker": "CHWM",
+      "name": "Chilwa Minerals Limited",
+      "offer": 5.6,
+      "kind": "Listing"
+    },
+    {
       "date": "2026-09-30",
       "ticker": "ACCV",
       "name": "Accelevation Holdings Corp.",
@@ -1933,6 +1940,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-26T03:17:07.770935+00:00",
+  "updated_at": "2026-12-27T02:45:59.106836+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
