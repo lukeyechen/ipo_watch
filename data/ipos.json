@@ -562,6 +562,13 @@
     },
     {
       "date": "2026-07-07",
+      "ticker": "IPXX",
+      "name": "Inflection Point Mach X Bleichroeder Corp.",
+      "offer": null,
+      "kind": "Listing"
+    },
+    {
+      "date": "2026-07-07",
       "ticker": "BCCQ",
       "name": "Bleichroeder Acquisition Corp. III",
       "offer": 10.0,
@@ -1940,6 +1947,6 @@
       "kind": "SPAC"
     }
   ],
-  "updated_at": "2026-12-29T04:49:52.615823+00:00",
+  "updated_at": "2026-12-30T03:41:25.200364+00:00",
   "source": "https://stockanalysis.com/ipos/2026/"
 }
